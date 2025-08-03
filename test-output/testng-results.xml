@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-03T11:35:51 IST" name="Default suite" finished-at="2025-08-03T11:36:03 IST" duration-ms="11866">
+    <groups>
+    </groups>
+    <test started-at="2025-08-03T11:35:51 IST" name="Default test" finished-at="2025-08-03T11:36:03 IST" duration-ms="11866">
+      <class name="reports.extent.DemoOnReports">
+        <test-method is-config="true" signature="extentInit()[pri:0, instance:reports.extent.DemoOnReports@3857f613]" started-at="2025-08-03T11:35:51 IST" name="extentInit" finished-at="2025-08-03T11:35:51 IST" duration-ms="244" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- extentInit -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:reports.extent.DemoOnReports@3857f613]" started-at="2025-08-03T11:35:51 IST" name="setUp" finished-at="2025-08-03T11:36:02 IST" duration-ms="10899" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="titleTest()[pri:0, instance:reports.extent.DemoOnReports@3857f613]" started-at="2025-08-03T11:36:02 IST" name="titleTest" finished-at="2025-08-03T11:36:02 IST" duration-ms="153" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- titleTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:reports.extent.DemoOnReports@3857f613]" started-at="2025-08-03T11:36:02 IST" name="tearDown" finished-at="2025-08-03T11:36:02 IST" duration-ms="220" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="endReport()[pri:0, instance:reports.extent.DemoOnReports@3857f613]" started-at="2025-08-03T11:36:02 IST" name="endReport" finished-at="2025-08-03T11:36:03 IST" duration-ms="305" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- endReport -->
+      </class> <!-- reports.extent.DemoOnReports -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
